@@ -66,7 +66,7 @@ jobs:
           --allow-unauthenticated \
           --tag production
       - name: Deploy to GCP Run - Staging environment
-        if: github.ref != 'refs/heads/main'
+        if: github.ref == 'refs/heads/staging'
         run: |
           echo "Deploying to staging environment"
           # Deploy service with to staging environment
